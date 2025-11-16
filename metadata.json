@@ -1,0 +1,5 @@
+{
+  "name": "HEIC Image Converter",
+  "description": "A web-based tool to convert HEIC/HEIF images to JPEG, PNG, WEBP, BMP, or TIFF formats. Select one or more files, choose your desired format, and download the converted images directly in your browser.",
+  "requestFramePermissions": []
+}
